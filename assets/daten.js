@@ -55,15 +55,6 @@ const TERMINE = [
   },
 
   {
-    id: "OKR-2027-1-03", typ: "kurs", rubrik: "allgemein",
-    titel: "Workshop Malen mit Acrylfarben",
-    beschreibung: "Verschiedene Techniken mit verschiedenen Materialien. Hinweis: Vorhandenes Material bitte mitbringen.",
-    optionen: [
-      { bezeichnung: "", kursleiter: "Britta Behrend", start: "2027-01-19", wochentag: "Dienstag", uhrzeit: "1899-12-30", ort: "Ehemalige Sozialstation, Boyebüll 8", anzahl: 1, preis: 5, kursbegrenzung: 12 }
-    ]
-  },
-
-  {
     id: "OKR-2027-01-02", typ: "kurs", rubrik: "sport",
     titel: "Bodyfit für Jedermann",
     beschreibung: "Ganzkörpertraining für alle Fitnesslevel. Hinweis: Sportbekleidung und Handtuch mitbringen.",
@@ -123,6 +114,15 @@ const TERMINE = [
     beschreibung: "Gemeinsames Kochen für Männer. Hinweis: Bitte kleine Behältnisse mitbringen. Kursgebühr zzgl. Kochumlage.",
     optionen: [
       { bezeichnung: "", kursleiter: "Gerd Kesseler", start: "2027-03-17", wochentag: "Mittwoch", uhrzeit: "1899-12-30", ort: "Schule Schuby", anzahl: 2, preis: 8, kursbegrenzung: 12 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-1-03", typ: "kurs", rubrik: "allgemein",
+    titel: "Workshop Malen mit Acrylfarben",
+    beschreibung: "Verschiedene Techniken mit verschiedenen Materialien. Hinweis: Vorhandenes Material bitte mitbringen.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Britta Behrend", start: "2027-01-22", wochentag: "Freitag", uhrzeit: "15.00", ort: "Ehemalige Sozialstation, Boyebüll 8", anzahl: 1, preis: 5, kursbegrenzung: 12 }
     ]
   },
 
