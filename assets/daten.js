@@ -37,6 +37,87 @@ const TERMINE = [
   },
 
   {
+    id: "OKR-2027-1-01", typ: "kurs", rubrik: "allgemein",
+    titel: "Orientalisches Trommeln für Anfänger",
+    beschreibung: "Einstieg ins Trommeln – unabhängig von Alter, Kultur und musikalischer Vorerfahrung.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Eleonore Burzlaff", start: "2027-01-27", wochentag: "Mittwoch", uhrzeit: "", ort: "Schule Schuby", anzahl: 10, preis: 25, kursbegrenzung: 15 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-1-02", typ: "kurs", rubrik: "gesundheit",
+    titel: "Physiosport für den Rücken",
+    beschreibung: "Kräftigung und Mobilisation für einen gesunden Rücken. Hinweis: Bitte Matte oder Wolldecke mitbringen.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Martina Henningsen", start: "2027-01-11", wochentag: "Montag", uhrzeit: "1899-12-30", ort: "Dag-Hammarskjöld-Haus, Schuby, Bahnhofstr. 3", anzahl: 10, preis: 25, kursbegrenzung: 20 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-1-03", typ: "kurs", rubrik: "allgemein",
+    titel: "Workshop Malen mit Acrylfarben",
+    beschreibung: "Verschiedene Techniken mit verschiedenen Materialien. Hinweis: Vorhandenes Material bitte mitbringen.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Britta Behrend", start: "2027-01-19", wochentag: "Dienstag", uhrzeit: "1899-12-30", ort: "Ehemalige Sozialstation, Boyebüll 8", anzahl: 1, preis: 5, kursbegrenzung: 12 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-02", typ: "kurs", rubrik: "sport",
+    titel: "Bodyfit für Jedermann",
+    beschreibung: "Ganzkörpertraining für alle Fitnesslevel. Hinweis: Sportbekleidung und Handtuch mitbringen.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Claudia Crusius", start: "2027-01-14", wochentag: "Donnerstag", uhrzeit: "1899-12-30", ort: "Schule Schuby, Turnhalle", anzahl: 10, preis: 27, kursbegrenzung: 20 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-03", typ: "kurs", rubrik: "sport",
+    titel: "Intervalltraining - Crossfit",
+    beschreibung: "Wir bleiben fit und beweglich. Eine Mischung aus Intervalltraining und Crossfit mit Claudia.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Claudia Crusius", start: "2027-01-11", wochentag: "Montag", uhrzeit: "1899-12-30", ort: "Schuby Sporthalle", anzahl: 10, preis: 35, kursbegrenzung: 22 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-04", typ: "kurs", rubrik: "allgemein",
+    titel: "Kerzen Workshop",
+    beschreibung: "Zwei individuelle Kerzenständer aus Gips und zehn Stabkerzen gestalten – ganz nach eigenem Geschmack (dippen und verzieren mit Schiebefolie). Materialien werden gestellt.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Hella Kleinschmidt", start: "2027-02-03", wochentag: "Mittwoch", uhrzeit: "1899-12-30", ort: "Begegnungsstätte Boyebüll 8, Schuby", anzahl: 1, preis: 35, kursbegrenzung: 12 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-05", typ: "kurs", rubrik: "gesundheit",
+    titel: "Wir bleiben in Bewegung mit Wassergymnastik – Freitags-Gruppe",
+    beschreibung: "Gymnastik im warmen Wasser – schonend für die Gelenke, für alle Altersgruppen geeignet.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Tanja Schimmer", start: "2027-01-08", wochentag: "Freitag", uhrzeit: "1899-12-30", ort: "Schwimmhalle Schleswig, kleines Becken", anzahl: 16, preis: 80, kursbegrenzung: 1 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-06", typ: "kurs", rubrik: "gesundheit",
+    titel: "Wir bleiben in Bewegung mit Wassergymnastik – Montag-Gruppe",
+    beschreibung: "Gymnastik im warmen Wasser – schonend für die Gelenke, für alle Altersgruppen geeignet.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Clarrisa Preusser", start: "2027-01-12", wochentag: "Montag", uhrzeit: "1899-12-30", ort: "Schwimmhalle Schleswig, kleines Becken", anzahl: 16, preis: 80, kursbegrenzung: 1 }
+    ]
+  },
+
+  {
+    id: "OKR-2027-01-07", typ: "kurs", rubrik: "allgemein",
+    titel: "Rum Latino – Se habla español - Vorankündigung 2027",
+    beschreibung: "Rum-Tasting mit Ingo Annies als Moderator. Vorgestellt werden 6 Rum aus dem spanischsprachigen Raum. Kosten sind vorab zu überweisen. Dauer ca. 2,5 Stunden.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Ingo Annies", start: "2027-03-12", wochentag: "Freitag", uhrzeit: "1899-12-30", ort: "Begegnungsstätte Boyebüll", anzahl: 1, preis: 25, kursbegrenzung: 20 }
+    ]
+  },
+
+  {
     id: "BIG-01", typ: "veranstaltung", veranstaltungsart: "buerger",
     titel: "Benötigen wir Kirche überhaupt noch?",
     beschreibung: "",
