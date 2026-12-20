@@ -28,15 +28,6 @@ const VERANSTALTUNG_META = {
 
 const TERMINE = [
   {
-    id: "OKR-2026-2-07", typ: "kurs", rubrik: "sport",
-    titel: "Line Dance Gruppe 2",
-    beschreibung: "Line Dance zu Country-Musik, Rock&Pop, Schlager und Oldies – ohne Partner, für jede Altersschicht.",
-    optionen: [
-      { bezeichnung: "", kursleiter: "Manuela Clausen", start: "2026-08-20", wochentag: "Donnerstag", uhrzeit: "18:00 – 19:00 Uhr", ort: "Dag-Hammarskjöld-Haus, Schuby, Bahnhofstr. 3", anzahl: 10, preis: 25, kursbegrenzung: null }
-    ]
-  },
-
-  {
     id: "OKR-2026-2-08", typ: "kurs", rubrik: "allgemein",
     titel: "Orientalisches Trommeln",
     beschreibung: "Die Welt des Rhythmus gemeinsam entdecken – unabhängig von Alter, Kultur und musikalischer Vorerfahrung.",
@@ -127,15 +118,6 @@ const TERMINE = [
   },
 
   {
-    id: "OKR-2026-2-19", typ: "kurs", rubrik: "gesundheit",
-    titel: "Erste Hilfe für den Hund ( Mit dem eigenen Hund)",
-    beschreibung: "Handeln im Notfall ( Wundversorgung usw. alles um im Notfall zu handel)",
-    optionen: [
-      { bezeichnung: "", kursleiter: "Sarah Kreimendahl u. Katharina Bündel", start: "2026-09-27", wochentag: "Sonntag", uhrzeit: "1899-12-30", ort: "Schuby Boyebüll 8", anzahl: 1, preis: 35, kursbegrenzung: 15 }
-    ]
-  },
-
-  {
     id: "OKR-2026-2-13", typ: "kurs", rubrik: "allgemein",
     titel: "Kerzen Workshop",
     beschreibung: "Zwei individuelle Kerzenständer aus Gips und zehn Stabkerzen gestalten – ganz nach eigenem Geschmack (dippen und verzieren mit Schiebefolie). Materialien werden gestellt.",
@@ -216,25 +198,34 @@ const TERMINE = [
     titel: "Rum Latino – Se habla español - Vorankündigung 2027",
     beschreibung: "Rum-Tasting mit Ingo Annies als Moderator. Vorgestellt werden 6 Rum aus dem spanischsprachigen Raum. Kosten sind vorab zu überweisen. Dauer ca. 2,5 Stunden.",
     optionen: [
-      { bezeichnung: "", kursleiter: "Ingo Annies", start: "2027-01-13", wochentag: "Freitag", uhrzeit: "19:30 Uhr", ort: "Sportlerheim", anzahl: 1, preis: 25, kursbegrenzung: 20 }
+      { bezeichnung: "", kursleiter: "Ingo Annies", start: "2027-03-12", wochentag: "Freitag", uhrzeit: "19:30 Uhr", ort: "Begenungsstärre Boyebüll", anzahl: 1, preis: 25, kursbegrenzung: 20 }
     ]
   },
 
   {
     id: "BIG-01", typ: "veranstaltung", veranstaltungsart: "buerger",
-    titel: "Das Frauenzentrum Schleswig",
-    beschreibung: "Die Arbeit des Frauenzentrums Schleswig ist sehr vielseitig und beschäftigt sich vor Allem mit Frauen in schwierigen Situationen. Gerade dann, wenn das Leben besonders problematisch ist, benötigen Frauen Hilfe und Unterstützung. Und dann stellen sich die Fragen: •\tWer bietet Unterstützung an? •\tWelche Unterstützung wird angeboten?  •\tWie läuft die Beratung ab?  •\tWelche Inhalte können in der Beratung angesprochen werden? Da diese Probleme oft aus häuslicher Gewalt resultieren und dies häufig im Verborgenen geschieht, betrifft dieses Thema doch viele Menschen direkt oder indirekt, auch die, die helfen wollen! •\tDoch was genau bedeutet „häusliche Gewalt“?  •\tWelche Formen kann sie annehmen?  •\tWie häufig kommt sie tatsächlich vor? In diesem Vortrag geben zwei Vertreterinnen des  Frauenzentrums Schleswig einen kompakten Überblick über die Definition, Formen und aktuelle Zahlen. Sie erfahren, warum das Thema Jede und Jeden betrifft – unabhängig von Alter, Geschlecht oder sozialem Umfeld – und welche konkreten Handlungsmöglichkeiten Sie im Alltag haben, wenn Sie häusliche Gewalt wahrnehmen oder selbst betroffen sind. Die Mitarbeiterinnen des Frauenzentrums Schleswig sind unter folgenden Kontaktdaten erreichbar: Telefon: 04621 – 25544 Mail: info@frauenzentrum-schleswig.de Weitere Informationen auch auf der Website www.frauenzentrum-schleswig.de",
+    titel: "Benötigen wir Kirche überhaupt noch?",
+    beschreibung: "",
     optionen: [
-      { bezeichnung: "", kursleiter: "Vertreterinnen des Frauenhauses", start: "2026-10-27", wochentag: "", uhrzeit: "", ort: "Dag Hammarsköld Haus in Schuby, Bahnhofstr. 3", anzahl: 1, preis: 0, kursbegrenzung: null }
+      { bezeichnung: "", kursleiter: "Pastor Kai Hansen", start: "2027-01-19", wochentag: "", uhrzeit: "", ort: "Dag Hammersköld Haus", anzahl: 1, preis: 0, kursbegrenzung: null }
     ]
   },
 
   {
     id: "BIG-02", typ: "veranstaltung", veranstaltungsart: "buerger",
-    titel: "Das Taktische Luftwaffengeschwader 51 \"Immelmann\" - Auftrag und Vorhaben",
-    beschreibung: "Das Taktische Luftwaffengeschwader 51 \"Immelmann\" ist in unserer unmittelbaren Nachbarschaft beheimatet - ein großer Nachbar, der vielen Menschen Arbeit bietet, der ein großer Wirtschaftsfaktor ist, den wir häufig hören und der hilft, unsere Freiheit zu bewahren. Aber was genau machen die vielen Menschen hinter dem Zaun. Der Kommandeur der Fliegenden Gruppe des TaktLwGeschw 51 \"I\", Herr Oberstleutnant Christian Becker, stellt in seinem Vortrag den Auftrag des Geschwaders dar. Welche Waffensysteme hat der Verband derzeit zur Erfüllung seiner Aufgaben. Wie sieht die  Struktur aus und welches sind die Herausforderungen durch die aktuelle sicherheitspolitische Situation. Die Vorhaben des Verbandes und die Bedeutung dieser Vorhaben für die Bundeswehr aber auch die Region werden von ihm erläutert. Oberstleutnant Becker steht anschließend für Fragen zur Verfügung.",
+    titel: "Thema: Knicklandschaft in Schleswig-Holstein",
+    beschreibung: "",
     optionen: [
-      { bezeichnung: "", kursleiter: "Oberstleutnant Christian Becker", start: "2026-11-10", wochentag: "", uhrzeit: "", ort: "Dag Hammarskjöld Haus in Schuby, Bahnhofstr3", anzahl: 1, preis: 0, kursbegrenzung: null }
+      { bezeichnung: "", kursleiter: "Arne Hinrichsen Vorsitzender vom Verein Wildtierrettung", start: "2027-02-22", wochentag: "", uhrzeit: "", ort: "Dag Hammersköld Haus", anzahl: 1, preis: 0, kursbegrenzung: null }
+    ]
+  },
+
+  {
+    id: "BIG-03", typ: "veranstaltung", veranstaltungsart: "buerger",
+    titel: "Die elektronische Patientenakte (ePA): Gläserner Patient oder gesundheitlicher Mehrwert für alle?",
+    beschreibung: "",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Katrin Reinhardt von der Verbraucherzentrale Schleswig-Holstein", start: "2027-03-09", wochentag: "", uhrzeit: "", ort: "Dag Hammersköld Haus", anzahl: 1, preis: 0, kursbegrenzung: null }
     ]
   }
 ];
