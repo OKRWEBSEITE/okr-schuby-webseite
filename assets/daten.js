@@ -118,6 +118,15 @@ const TERMINE = [
   },
 
   {
+    id: "OKR-2027-01-08", typ: "kurs", rubrik: "koch",
+    titel: "Männer kochen",
+    beschreibung: "Gemeinsames Kochen für Männer. Hinweis: Bitte kleine Behältnisse mitbringen. Kursgebühr zzgl. Kochumlage.",
+    optionen: [
+      { bezeichnung: "", kursleiter: "Gerd Kesseler", start: "2027-03-17", wochentag: "Mittwoch", uhrzeit: "1899-12-30", ort: "Schule Schuby", anzahl: 2, preis: 8, kursbegrenzung: 12 }
+    ]
+  },
+
+  {
     id: "BIG-01", typ: "veranstaltung", veranstaltungsart: "buerger",
     titel: "Benötigen wir Kirche überhaupt noch?",
     beschreibung: "",
